@@ -13,3 +13,5 @@ keywords:
   - Lorenz-96
   - sparse regression
 license: MIT
+repository-code: "https://github.com/kentakurosawa01-beep/RSINDy-L96_publication"
+version: "1.0.0"
