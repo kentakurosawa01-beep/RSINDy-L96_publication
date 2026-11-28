@@ -98,7 +98,10 @@ Please cite the accompanying manuscript:
 > Kurosawa, Kenta. *Sequential Identification of Missing Dynamics through
 > Sparse Regression and Data Assimilation*.
 
-Software citation metadata are provided in `CITATION.cff`. Publication details
-and the code DOI will be added when confirmed.
+Software citation metadata are provided in `CITATION.cff`.
+The archived source for **v1.0.0** is available on Zenodo:
+[doi:10.5281/zenodo.24622542](https://doi.org/10.5281/zenodo.24622542).
+This version-specific DOI identifies the code release used for citation;
+publication details for the manuscript will be added when confirmed.
 
 This code is distributed under the [MIT License](LICENSE).
