@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript named in the README."
+type: software
+title: "RSINDy-L96: Code for Sequential Identification of Missing Dynamics through Sparse Regression and Data Assimilation"
+authors:
+  - family-names: "Kurosawa"
+    given-names: "Kenta"
+    affiliation: "Center for Environmental Remote Sensing, Chiba University, Chiba, Japan"
+abstract: "MATLAB and Python code for Lorenz-96 experiments combining residual sparse identification of nonlinear dynamics with ensemble data assimilation."
+keywords:
+  - RSINDy
+  - data assimilation
+  - Lorenz-96
+  - sparse regression
+license: MIT
